@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研 PPT 制作与审查"
+  short_description: "从研究问题、方法与证据组织学术报告，撰写讲稿并逐页审查科研结论"
+  default_prompt: "请用 $research-ppt 制作科研报告和逐页讲稿，完成后按审稿标准复查，并注明仍待核实的结论。"
