@@ -1,0 +1,13 @@
+# Only the generic skill and its repository documentation are included.
+*
+!/.gitignore
+!/README.md
+!/research-ppt/
+!/research-ppt/SKILL.md
+!/research-ppt/agents/
+!/research-ppt/agents/openai.yaml
+!/research-ppt/references/
+!/research-ppt/references/authoring.md
+!/research-ppt/references/review.md
+!/research-ppt/scripts/
+!/research-ppt/scripts/inspect_pptx.py
