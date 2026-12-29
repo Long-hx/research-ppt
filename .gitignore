@@ -1,4 +1,4 @@
-# Only the generic skill and its repository documentation are included.
+# Publish only the skill, its documentation and named school identity assets.
 *
 !/.gitignore
 !/README.md
@@ -9,5 +9,11 @@
 !/research-ppt/references/
 !/research-ppt/references/authoring.md
 !/research-ppt/references/review.md
+!/research-ppt/references/tsinghua-templates.md
+!/research-ppt/assets/
+!/research-ppt/assets/tsinghua/
+!/research-ppt/assets/tsinghua/thu-zh.png
+!/research-ppt/assets/tsinghua/thu-bilingual.png
+!/research-ppt/assets/tsinghua/svm-bilingual.png
 !/research-ppt/scripts/
 !/research-ppt/scripts/inspect_pptx.py
